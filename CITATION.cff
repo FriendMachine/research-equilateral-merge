@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version of the verification materials when using the checker or certificates."
+type: software
+title: "Merging spectral sites at a tight equilateral triangle — verification materials"
+authors:
+  - family-names: Winters
+    given-names: Josh
+version: "1"
+repository-code: "https://github.com/FriendMachine/research-equilateral-merge"
+url: "https://github.com/FriendMachine/research-equilateral-merge/releases/tag/v1"
